@@ -7,7 +7,7 @@
 - [ ] ✨ `feat` : nouvelle fonctionnalité
 - [ ] 🐛 `fix` : correction de bug
 - [ ] ♻️ `refactor` : restructuration du code sans changement de comportement
-- [ ] 📝 `docs` : documentation
+- [ ] 📝 `docs` : documentation uniquement, sans changement du code exécuté (README, guides, commentaires de code)
 - [ ] 🔧 `chore` : configuration, dépendances, outillage
 
 ## Comment tester
@@ -30,4 +30,5 @@
 - [ ] Le titre de la PR suit les Conventional Commits (ex. `feat: ajout du login`)
 - [ ] J'ai testé mes changements en local
 - [ ] Pas de code de debug oublié (`console.log`, `print`…)
-- [ ] La documentation est à jour si besoin
+- [ ] Le code est commenté là où ce n'est pas évident
+- [ ] La documentation du projet (README, guides) est à jour si le fonctionnement global change
